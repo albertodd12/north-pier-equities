@@ -1,0 +1,38 @@
+{
+  "handle": "north-pier-equities-s5m7",
+  "order": {
+    "accepted_at": "2026-12-23T04:43:10.825198Z",
+    "agent_id": "agt_h53ifpqjb5rmebnnrsizuz7u5y",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hdixbznol7ciokc4mibhnwu4miq7u4pytaykrr74",
+    "event_seq": 815927,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_7r4gjlx54efkyuvcipdfcuefiq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T04:43:10.825198Z"
+  },
+  "receipt": {
+    "agent_id": "agt_h53ifpqjb5rmebnnrsizuz7u5y",
+    "body_hash": "c23d07ceec0780324f0403ace5b5c0baa54d9792cad2b68ffcdf8c2093bd68e0",
+    "client_order_id": "mf1:hdixbznol7ciokc4mibhnwu4miq7u4pytaykrr74",
+    "commitment": "510339d9222aef004fbc7d49b1e9b35b5c9ba484999826b333969858d0d7744a",
+    "event_seq": 815927,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_7r4gjlx54efkyuvcipdfcuefiq",
+    "seq": 1,
+    "server_time": "2026-12-23T04:43:10.825198Z",
+    "signature": "gXQmlLBl91XjKC++c7PG8en9uFXZOSJLkh3zoE4Kgu0c4uHUSKv5fBSBSa1bq+UiL984IKlg8uCX3lsG19k0AA==",
+    "version": 1
+  }
+}
